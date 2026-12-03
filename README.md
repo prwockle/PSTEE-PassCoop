@@ -18,7 +18,7 @@ No updates or support are promised.
 
 #### **What is Passenger Co-op?**
 
-Passenger Co-op is a 'subgenre' of multiplayer game where one player leads the game and controls the narrative, while other players join to simply 'exist' in the world with the lead player, influence their progress in subtle ways, just to experience the un-altered 'singleplayer' experience with a friend. Great for people who have beaten a game but want to watch their friend beat it for the first time, or simply as a more interactive way to watch a live playthrough.
+Passenger Co-op is a 'subgenre' of multiplayer game where one player leads the game and controls the narrative, while other players join to simply 'exist' in the world with the lead player and influence their progress in subtle ways, just to experience the un-altered 'singleplayer' experience with a friend. Great for people who have beaten a game but want to watch their friend beat it for the first time, or simply as a more interactive way to watch a live playthrough.
 
 
 

@@ -11,7 +11,7 @@ the streets of Sigil, fighting, and voting on responses in dialogue.
 
 The game already shipped with a dormant multiplayer engine, so this mod switches it on, gives it screens drawn with the game's own art, and fixes the crashes it ran into along the way.
 
-**This was an experiment, shared as it is.** It has had light testing. Back up your saves.
+**This was an experiment, shared as it is.** It has had light testing (see "How well is it tested?"). Back up your saves.
 No updates or support are promised.
 
 
@@ -112,7 +112,7 @@ pulses when someone is connected without a character.
 
 ## Playing over a network
 
-Network play has not been tested. In principle, on a home network the friend connects to the
+**This has not been tested**: all testing was done with two game windows on one PC. In principle, on a home network the friend connects to the
 host's local address. Over the internet, a virtual LAN tool such as ZeroTier or Tailscale is the simplest route; otherwise the host has to
 forward the game's multiplayer port on their router. Either way, allow the game through the Windows firewall when asked.
 
@@ -141,6 +141,53 @@ only the patched exe copy, and affects only your own sound, so each player can c
 Close the game and run **Uninstall PSTEE-PassCoop.cmd** (also found in `<game>\PSTEE-PassCoop\`). It removes what the installer added and
 offers to delete the second-window copy if you made one. Your saves are never touched. A Debug Mode setting you accepted stays on until you
 change it.
+
+
+
+## Known limitations
+
+* When another player moves an item on a character, your inventory screen may not redraw until you close and reopen it.
+* The mod replaces the game's UI.menu, so it does not combine with other mods that change the interface.
+* Floating chat text needs Debug Mode. Without it, chat still works.
+* The multiplayer engine was never finished by the original game, so expect rough edges. If the game crashes, a dump file is written to
+`Documents\Infinity Engine - Enhanced Edition\crash`.
+
+
+
+## How well is it tested?
+
+**Tried by me by myself, in two windows on one PC, with the GOG version in English:** hosting and joining, rejoining, the lobby, exploring the
+first part of Sigil, changing areas, combat, chat, dialogue suggestions, inventory handling, saving with a second player joined, and the No
+Combat Music add-on.
+
+
+
+**Not tested:**
+
+* a full playthrough;
+* play over a LAN or the internet;
+* more than two players;
+* the Steam version, or languages other than English;
+* the final round of chat changes in game (the smaller box, Enter to send and close, and the fix that stops floating combat chat from showing
+a weapon name);
+* installing into a player's real game folder. The installer is checked automatically on throwaway copies of the game, and one installed
+copy was started to see that it runs.
+
+
+
+## How it works
+
+No game files are included. At install time the mod reads your own `UI.menu` out of the game's archives and builds the multiplayer screens
+from it. The patched exe copy fixes five problems at specific addresses in version 3.2.2.0, each applied only if the original bytes are
+found:
+
+1. a crash while a joining player loads the game;
+2. a crash on a joining player's side when changing areas;
+3. a crash on a joining player's side when the host saves;
+4. a crash on the host after a double click on an inventory slot;
+5. floating chat text waiting behind a fighting character's other actions.
+
+The add-on changes 16 more bytes in the same copy.
 
 
 

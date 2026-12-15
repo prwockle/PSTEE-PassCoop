@@ -1,5 +1,5 @@
 # **Planescape: Torment Passenger Co-op**
-
+<img src="ui1.png">
 "Passenger Co-op" multiplayer mod for **Planescape: Torment - Enhanced Edition**.
 
 
@@ -23,11 +23,13 @@ Passenger Co-op is a 'subgenre' of multiplayer game where one player leads the g
 
 
 ## Features
-
+<img src="ui2.png">
 * **Host** and **Join** buttons on the start screen: one click to open a saved game, one click to join it.
 * The lobby hands each joining player a free party member and readies everyone; the host just presses Start Game.
+<img src="gif2.gif">
 * A shared world: explore, change areas, fight. The second player sees dialogue and suggests answers.
 * Chat: Enter opens it, Enter sends and closes it. Each line plays a sound and floats over the speaker's character, in combat too.
+<img src="gif1.gif">
 * A **Players** button in the game: kick, set what each player may do, hand characters to players, let someone rejoin.
 * Optional add-on **No Combat Music**: ordinary fights keep the background music that was already playing.
 

@@ -17,7 +17,7 @@ No updates or support are promised.
 
 Passenger Co-op is a 'subgenre' of co-op where one player leads the game and controls the narrative, while other players join to simply 'exist' in the world with the lead player and influence their progress in subtle ways, just to experience the un-altered 'singleplayer' experience with a friend. Great for people who have beaten a game but want to watch their friend beat it for the first time, or simply as a more interactive way to watch a live playthrough.
 
-Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582938137041313874/1582938137041313874">Let me know on Discord</a>.
+**Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582938137041313874/1582938137041313874">Let me know on Discord</a>.**
 
 
 
@@ -205,10 +205,7 @@ This mod was made by prwockle with AI assistance.
 https://github.com/prwockle/PSTEE-PassCoop
 
 
-
-To discuss this mod, report bugs, or make suggestions for new features, dm me on discord!
-
-https://discord.com/users/103656897713807360
+**Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582938137041313874/1582938137041313874">Let me know on Discord</a>.**
 
 perrowack@pm.me
 

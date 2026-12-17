@@ -3,10 +3,7 @@
 "Passenger Co-op" multiplayer mod for **Planescape: Torment - Enhanced Edition**.
 
 
-
-One player hosts, plays the Nameless One and owns the story. A friend joins and rides along as a party member (Morte, to begin with): walking
-the streets of Sigil, fighting, and voting on responses in dialogue.
-
+One player hosts, plays the Nameless One and owns the story. Up to 3 friends join and ride along as party members, walking the streets, fighting, and voting on responses in dialogue.
 
 
 The game already shipped with a dormant multiplayer engine, so this mod switches it on, gives it screens drawn with the game's own art, and fixes the crashes it ran into along the way.

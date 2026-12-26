@@ -39,7 +39,7 @@ Passenger Co-op is a 'subgenre' of co-op where one player leads the game and con
 * Windows 10 or 11.
 * Planescape: Torment - Enhanced Edition **version 3.2.2.0**, one copy per player. Developed and tried with the GOG version. The Steam version
 is untested. The installer checks the game's exe and refuses to patch a different build.
-* **Every player installs the mod.**
+* **Every player installs the mod**, in the same version.
 
 
 
@@ -53,6 +53,9 @@ game folder.
    * *Turn Debug Mode on?* Say yes if you want chat text to float over characters. Debug Mode also enables the game's Ctrl+Space console.
    * *Install the No Combat Music add-on?* Your choice; you can add or remove it later.
 4. Start the game from the new **PSTEE-PassCoop** shortcut on your desktop.
+
+**Updating from an earlier version:** close the game and run the new installer; there is no need to uninstall first. A second window you set
+up is updated too. Everyone in a session has to update.
 
 If it reports "access denied" (a game installed under Program Files), right-click the .cmd and choose Run as administrator. Windows or an
 antivirus program may warn about these files: they are scripts that write a modified copy of the game's exe. All of them are plain text, so
@@ -89,7 +92,7 @@ The joining player needs no save: the host's world is sent to them.
 ### Start a session
 
 1. **Host:** click **Host**, pick a save, and wait in the lobby. Host reuses your last session name and password; use **Multiplayer** to
-change them.
+change them. A co-op game always starts from a save: for a fresh playthrough, start it in single player, save, and bring that save over.
 2. **Friend:** click **Join**. It connects to the last address used (this PC the first time). To reach another PC the first time, use
 Multiplayer, then Direct Connection, and type the host's address.
 3. The lobby assigns a character and readies up on its own. **Host:** press **Start Game**. (Change Player and the gems still override this,
@@ -169,8 +172,6 @@ Combat Music add-on.
 * play over a LAN or the internet;
 * more than two players;
 * the Steam version, or languages other than English;
-* the final round of chat changes in game (the smaller box, Enter to send and close, and the fix that stops floating combat chat from showing
-a weapon name);
 * installing into a player's real game folder. The installer is checked automatically on throwaway copies of the game, and one installed
 copy was started to see that it runs.
 
@@ -186,7 +187,7 @@ found:
 2. a crash on a joining player's side when changing areas;
 3. a crash on a joining player's side when the host saves;
 4. a crash on the host after a double click on an inventory slot;
-5. floating chat text waiting behind a fighting character's other actions.
+5. floating chat text waiting behind a fighting character's other actions, or showing other words on another player's screen.
 
 The add-on changes 16 more bytes in the same copy.
 
